@@ -16,4 +16,11 @@ Data requirements
 - Random livestreams
 - Recommended livestreams, based on people you follow, and people they follow
 - Search by livestream titles, and channel name
+- Creators added by a specific user
 
+### Sort keys
+**Livestream**
+- sort_key: categoryId#language#videoId
+
+**User**
+- sort_key: serviceName#addedBy
